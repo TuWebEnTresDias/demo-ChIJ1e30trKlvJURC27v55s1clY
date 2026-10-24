@@ -184,7 +184,7 @@
       var encodedMessage = encodeURIComponent(whatsappMessage);
       var whatsappUrl = 'https://wa.me/5491155655290?text=' + encodedMessage;
 
-      window.open(whatsappUrl, '_blank', 'noopener');
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     });
   }
 
